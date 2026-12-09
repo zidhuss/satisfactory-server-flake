@@ -254,7 +254,7 @@ in
   };
 
   config = lib.mkIf cfg.enable {
-    nixpkgs.overlays = lib.mkDefault [
+    nixpkgs.overlays = [
       self.overlays.default
       steam-fetcher.overlay
     ];
